@@ -1,7 +1,7 @@
 # 👨‍💻 Diego Herrera
 ## ⌨️ Desarrollador Software Full-stack
 # 💫 Sobre mí:
-Soy Técnico Superior en Desarrollo de AplicacionesMultiplataforma (DAM) y actualmente me encuentro en fomación haciendo un curso de especializacion en Desarrollo de Aplicaciones en Lenguaje Python. Tengo una fuerte motivación por aprender, aportar en equipos dinámicos y seguir desarrollándome tanto a nivel técnico como personal. 
+Soy Técnico Superior en Desarrollo de AplicacionesMultiplataforma (DAM) y también cuento con curso de especializacion en Desarrollo de Aplicaciones en Lenguaje Python. Tengo una fuerte motivación por aprender, aportar en equipos dinámicos y seguir desarrollándome tanto a nivel técnico como personal. 
 
 
 
